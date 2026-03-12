@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+section {
+    background-color: #1B1E27;
+    height: 928px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+main {
+    height: 399px;
+}
+
+footer {
+    height: 70px;
+    background-color: #272C3D;
+    display: flex;
+}
+
+header nav {
+    display: flex;
+    height: 70px;
+    background-color: #272C3D;
+}
+
+.btnimg {
+    background-color: black;
+}
+
+.dropbtn {
+    background-color: black;
+    color: white;
+    width: 166px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 75px;
+    border: none;
+    cursor: pointer;
+    border-radius: 18px;
+}
+
+.ul1 {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: 25px;
+}
+
+.search {
+    width: 20px;
+    height: 18px;
+}
+
+input {
+    background-color: #404864;
+    color: white;
+    font-size: 12px;
+    padding: 5px 4px;
+    border: none;
+    border-radius: 16px;
+}
+
+::placeholder {
+    color: white;
+    font-size: 12px;
+}
+
+.drop {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-right: 25px;
+}
+
+.search {
+    position: relative;
+    right: 25px;
+    top: 10-px;
+}
+
+.ul1 li a {
+    color: white;
+}
+
+.ul1 li a:hover {
+    color: #FF9C28;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-contant {
+    display: none;
+    position: absolute;
+    background-color: white;
+    width: 100%;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    border-radius: 5px;
+}
+
+.dropdown-contant a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+.dropdown-contant a:hover {
+    color: black;
+}
+
+.dropdown-contant a:hover {
+    background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-contant {
+    display: block;
+}
+
+.img1 {
+    width: 100%;
+}
+
+body {
+    background-color: black;
+}
+
+main h2 {
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 32px;
+}
+
+.div1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.one {
+    cursor: pointer;
+}
+
+.div2 p {
+    color: white;
+}
+
+.div3 {
+    display: flex;
+}
+
+.div2 {
+    width: 740px;
+    margin: auto;
+}
+
+.div3 p {
+    font-size: 14px;
+}
+
+.p {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.div4 p {
+    color: white;
+}
+
+.div4 {
+    width: 740px;
+    margin: auto;
+}
+
+.div5 {
+    display: flex;
+}
+
+.p {
+    font-size: 24px;
+}
+
+.p1 {
+    font-size: 14px;
+}
+footer nav ul {
+    display: flex;
+    gap: 26px;
+}
+footer nav ul li a {
+    color: white;
+}
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+footer nav {
+    margin-right: 43px;
+}
+footer img {
+    margin-left: 47px;
+}
+.dropbtn, input {
+    height: 30px;
+    border-radius: 5px;
+}
